@@ -1,1 +1,1 @@
-Welcome to the Kajin wiki!
+Como obter o kajin
