@@ -11,7 +11,7 @@ Bem-vindo à wiki do **Kajin**, o bot de poker desenvolvido em Python para servi
 [Licença](https://github.com/vinzk15/Kajin/wiki/_new#licen%C3%A7a)
 
 ## Visão Geral
-Kajin é um bot de poker criado para adicionar um elemento divertido aos seus servidores Discord. Embora não ofereça uma experiência completa de poker, ele permite que você jogue uma versão simplificada do jogo com seus amigos.
+Kajin é um bot de poker criado para adicionar um elemento divertido aos seus servidores Discord. Ele permite que você jogue uma versão simplificada do jogo com seus amigos.
 
 ## Comandos
 Aqui estão alguns dos comandos principais disponíveis no Kajin:
